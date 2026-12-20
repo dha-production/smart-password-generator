@@ -196,3 +196,5 @@ Released under the [MIT License](LICENSE).
 - [Lucide](https://lucide.dev/) for the icon style (icons are inlined as SVG).
 - [OWASP](https://owasp.org/) guidance on password and cryptographic practices.
 - Everyone who contributes to open source.
+#   s m a r t - p a s s w o r d - g e n e r a t o r  
+ 

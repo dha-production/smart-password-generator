@@ -1,0 +1,27 @@
+/* responsive.css — tablet and smartphone adjustments */
+
+@media (max-width: 768px) {
+  .main { padding-block: 2rem 1.5rem; }
+  .card { padding: 1.4rem; border-radius: 22px; }
+}
+
+@media (max-width: 520px) {
+  .container { padding-inline: 1rem; }
+  .brand__name { font-size: 0.95rem; }
+  .card { padding: 1.1rem; border-radius: 20px; }
+
+  .password-box { flex-direction: column; align-items: stretch; padding: 0.9rem; }
+  .password-box__text { font-size: 1.05rem; }
+  .password-box__actions { justify-content: space-between; }
+  .password-box__actions .btn { flex: 1; }
+
+  .toast { bottom: 1rem; }
+}
+
+@media (max-width: 360px) {
+  .brand__name { display: none; }
+}
+
+@media (min-width: 1200px) {
+  .container { max-width: 720px; }
+}

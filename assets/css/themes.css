@@ -1,0 +1,72 @@
+/* themes.css — design tokens for light and dark themes */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f5f7;
+  --bg-glow-1: rgba(112, 72, 232, 0.12);
+  --bg-glow-2: rgba(0, 113, 227, 0.08);
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-solid: #ffffff;
+  --surface-alt: #f0f0f4;
+  --border: rgba(0, 0, 0, 0.1);
+  --text: #1d1d1f;
+  --text-muted: #5c5c66;
+  --accent: #7048e8;
+  --accent-hover: #5f39d4;
+  --accent-text: #5b34d6;
+  --accent-soft: rgba(112, 72, 232, 0.12);
+  --on-accent: #ffffff;
+  --track: #d4d4dc;
+  --shadow: 0 10px 40px rgba(20, 20, 50, 0.1), 0 2px 6px rgba(20, 20, 50, 0.05);
+  --focus: #5b34d6;
+  --danger: #c4262b;
+  --danger-soft: rgba(196, 38, 43, 0.1);
+  --char-upper: #1d1d1f;
+  --char-lower: #1d1d1f;
+  --char-number: #0b63c5;
+  --char-symbol: #b3261e;
+  --level-none: #d4d4dc;
+  --level-weak: #d9363e;
+  --level-fair: #e08a00;
+  --level-good: #7a9b00;
+  --level-strong: #1f9d55;
+  --level-excellent: #0f8a6a;
+  --toast-bg: #1d1d1f;
+  --toast-text: #ffffff;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --bg-glow-1: rgba(139, 108, 240, 0.22);
+  --bg-glow-2: rgba(64, 98, 255, 0.12);
+  --surface: rgba(22, 30, 60, 0.62);
+  --surface-solid: #141c3a;
+  --surface-alt: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.12);
+  --text: #eef0ff;
+  --text-muted: #a9b0d0;
+  --accent: #7048e8;
+  --accent-hover: #8460f0;
+  --accent-text: #b9a6ff;
+  --accent-soft: rgba(139, 108, 240, 0.2);
+  --on-accent: #ffffff;
+  --track: #2c3560;
+  --shadow: 0 14px 50px rgba(0, 0, 0, 0.45), 0 2px 8px rgba(0, 0, 0, 0.3);
+  --focus: #b9a6ff;
+  --danger: #ff8a8f;
+  --danger-soft: rgba(255, 90, 100, 0.14);
+  --char-upper: #eef0ff;
+  --char-lower: #eef0ff;
+  --char-number: #7cc0ff;
+  --char-symbol: #ff9c93;
+  --level-none: #2c3560;
+  --level-weak: #ff5a62;
+  --level-fair: #ffb02e;
+  --level-good: #b6d63a;
+  --level-strong: #3ddc84;
+  --level-excellent: #2ee6b8;
+  --toast-bg: #eef0ff;
+  --toast-text: #0b1020;
+}
